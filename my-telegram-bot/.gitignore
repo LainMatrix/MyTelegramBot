@@ -1,0 +1,50 @@
+# Ignore Visual Studio, Rider and common build artifacts
+.vs/
+.idea/
+.vscode/
+
+# Build outputs
+bin/
+obj/
+/bin/
+/obj/
+
+# Rider settings
+*.DotSettings.user
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+
+# Logs
+*.log
+TestResults/
+
+# Publish output
+/publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and env
+.env
+appsettings.Development.json
+
+# Temporary files
+*.tmp
+*.temp
+
+# Other
+*.db
+*.cache
+.idea/**/workspace.xml
+.idea/**/tasks.xml
